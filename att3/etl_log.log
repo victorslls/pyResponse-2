@@ -1,0 +1,38 @@
+2025-09-30 20:19:55,553 - INFO - Iniciando processo ETL.
+2025-09-30 20:19:56,165 - ERROR - Erro ao acessar a API: ('Connection broken: IncompleteRead(104929 bytes read, 1830795 more expected)', IncompleteRead(104929 bytes read, 1830795 more expected))
+2025-09-30 20:19:56,165 - ERROR - Erro no processo ETL: ('Connection broken: IncompleteRead(104929 bytes read, 1830795 more expected)', IncompleteRead(104929 bytes read, 1830795 more expected))
+2025-09-30 20:22:46,804 - INFO - Iniciando processo ETL.
+2025-09-30 20:22:47,421 - ERROR - Erro ao acessar a API: ('Connection broken: IncompleteRead(110769 bytes read, 1824955 more expected)', IncompleteRead(110769 bytes read, 1824955 more expected))
+2025-09-30 20:22:47,422 - ERROR - Erro no processo ETL: ('Connection broken: IncompleteRead(110769 bytes read, 1824955 more expected)', IncompleteRead(110769 bytes read, 1824955 more expected))
+2025-09-30 20:24:17,727 - INFO - Iniciando processo ETL.
+2025-09-30 20:24:18,323 - ERROR - Erro ao acessar a API: ('Connection broken: IncompleteRead(104929 bytes read, 1830795 more expected)', IncompleteRead(104929 bytes read, 1830795 more expected))
+2025-09-30 20:24:18,323 - ERROR - Erro no processo ETL: ('Connection broken: IncompleteRead(104929 bytes read, 1830795 more expected)', IncompleteRead(104929 bytes read, 1830795 more expected))
+2025-09-30 20:25:19,139 - INFO - Iniciando processo ETL.
+2025-09-30 20:25:19,153 - INFO - Banco de dados e tabela criados com sucesso.
+2025-09-30 20:25:19,153 - INFO - Coletando dados da URL: http://universities.hipolabs.com/search?country=Brazil
+2025-09-30 20:25:19,506 - INFO - Dados salvos no cache: cache_Brazil.json
+2025-09-30 20:25:19,508 - INFO - Países salvos no cache: 1 países
+2025-09-30 20:25:19,508 - INFO - Carregando dados para o país: Brazil
+2025-09-30 20:25:19,508 - INFO - Coletando dados da URL: http://universities.hipolabs.com/search?country=Brazil
+2025-09-30 20:25:19,509 - INFO - Carregando dados do cache: cache_Brazil.json
+2025-09-30 20:25:19,526 - INFO - Processados 190 registros.
+2025-09-30 20:25:19,531 - INFO - Inseridos 190 registros no banco.
+2025-09-30 20:25:21,534 - INFO - ETL concluído com sucesso.
+2025-09-30 20:25:59,639 - INFO - Iniciando processo ETL.
+2025-09-30 20:25:59,639 - INFO - Banco de dados e tabela criados com sucesso.
+2025-09-30 20:25:59,639 - INFO - Carregando países do cache: countries.json
+2025-09-30 20:25:59,640 - INFO - Carregando dados para o país: Brazil
+2025-09-30 20:25:59,640 - INFO - Coletando dados da URL: http://universities.hipolabs.com/search?country=Brazil
+2025-09-30 20:25:59,640 - INFO - Carregando dados do cache: cache_Brazil.json
+2025-09-30 20:25:59,640 - INFO - Processados 190 registros.
+2025-09-30 20:25:59,646 - INFO - Inseridos 190 registros no banco.
+2025-09-30 20:26:01,647 - INFO - ETL concluído com sucesso.
+2025-09-30 20:26:44,439 - INFO - Iniciando processo ETL.
+2025-09-30 20:26:44,441 - INFO - Banco de dados e tabela criados com sucesso.
+2025-09-30 20:26:44,441 - INFO - Carregando países do cache: countries.json
+2025-09-30 20:26:44,442 - INFO - Carregando dados para o país: Brazil
+2025-09-30 20:26:44,442 - INFO - Coletando dados da URL: http://universities.hipolabs.com/search?country=Brazil
+2025-09-30 20:26:44,442 - INFO - Carregando dados do cache: cache_Brazil.json
+2025-09-30 20:26:44,443 - INFO - Processados 190 registros.
+2025-09-30 20:26:44,450 - INFO - Inseridos 190 registros no banco.
+2025-09-30 20:26:46,451 - INFO - ETL concluído com sucesso.
